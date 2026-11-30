@@ -13,15 +13,15 @@ var wms_layers = [];
             })
         });
 
-        var lyr_GoogleHybrid_1 = new ol.layer.Tile({
-            'title': 'Google Hybrid',
+        var lyr_GoogleSatellite_1 = new ol.layer.Tile({
+            'title': 'Google Satellite',
             'type':'base',
             'opacity': 1.000000,
             
             
             source: new ol.source.XYZ({
             attributions: '<a href="https://www.google.at/permissions/geoguidelines/attr-guide.html">Map data ©2015 Google</a>',
-                url: 'https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}'
+                url: 'https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}'
             })
         });
 var format_200MeterSegments_2 = new ol.format.GeoJSON();
@@ -176,11 +176,11 @@ var group_200MeterSegmentsandChainages = new ol.layer.Group({
                                 fold: 'open',
                                 title: '200 Meter Segments and Chainages'});
 var group_Basemap = new ol.layer.Group({
-                                layers: [lyr_GoogleRoad_0,lyr_GoogleHybrid_1,],
+                                layers: [lyr_GoogleRoad_0,lyr_GoogleSatellite_1,],
                                 fold: 'open',
                                 title: 'Basemap'});
 
-lyr_GoogleRoad_0.setVisible(true);lyr_GoogleHybrid_1.setVisible(true);lyr_200MeterSegments_2.setVisible(true);lyr_200MeterChainages_3.setVisible(true);lyr_1034P4Overlap_4.setVisible(true);lyr_1034P1Overlap_5.setVisible(true);lyr_1105Overlap_6.setVisible(true);lyr_1211Overlap_7.setVisible(true);lyr_PhotoEvidence_8.setVisible(true);lyr_1278PointDamages_9.setVisible(true);lyr_1278Damages_10.setVisible(true);
+lyr_GoogleRoad_0.setVisible(true);lyr_GoogleSatellite_1.setVisible(true);lyr_200MeterSegments_2.setVisible(true);lyr_200MeterChainages_3.setVisible(true);lyr_1034P4Overlap_4.setVisible(true);lyr_1034P1Overlap_5.setVisible(true);lyr_1105Overlap_6.setVisible(true);lyr_1211Overlap_7.setVisible(true);lyr_PhotoEvidence_8.setVisible(true);lyr_1278PointDamages_9.setVisible(true);lyr_1278Damages_10.setVisible(true);
 var layersList = [group_Basemap,group_200MeterSegmentsandChainages,group_OverlapResults,group_1278PhotoEvidenceData,group_1278UnsealedDamage];
 lyr_200MeterSegments_2.set('fieldAliases', {'fid': 'fid', 'Damage Num': 'Damage Num', 'Asset ID': 'Asset ID', 'Asset Name': 'Asset Name', 'Chainage F': 'Chainage F', 'Chainage T': 'Chainage T', 'Latitude F': 'Latitude F', 'Longitude': 'Longitude', 'Latitude T': 'Latitude T', 'Longitud_1': 'Longitud_1', 'Chainage_1': 'Chainage_1', 'Chainage_2': 'Chainage_2', });
 lyr_200MeterChainages_3.set('fieldAliases', {'fid': 'fid', 'src_fid': 'src_fid', 'road_id': 'road_id', 'part': 'part', 'chainage': 'chainage', 'ch_label': 'ch_label', 'bnd_type': 'bnd_type', 'direction': 'direction', });
