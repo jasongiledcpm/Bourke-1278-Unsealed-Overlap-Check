@@ -7,12 +7,12 @@ var map = new ol.Map({
         constrainResolution: false,
         maxZoom: 28,
         minZoom: 1,
-        extent: [16054030.636076, -3610246.478902, 16324348.313084, -3375262.593997],
+        extent: [16053804.568942, -3619371.433887, 16324348.313084, -3375262.593997],
     })
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([16054030.636076, -3610246.478902, 16324348.313084, -3375262.593997], map.getSize());
+map.getView().fit([16053804.568942, -3619371.433887, 16324348.313084, -3375262.593997], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
